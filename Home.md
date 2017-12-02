@@ -30,3 +30,5 @@ SpotlightManager.sharedInstance.reloadInitialItems()
 When user tap to an item in Spotlight Search results, **spotlightItemTapAction** function is called. You can edit this function to do any action you want.
 
 That is all.
+
+![](https://github.com/omerfarukozturk/spotlight/blob/master/appvideo_sample2.gif?raw=true)
